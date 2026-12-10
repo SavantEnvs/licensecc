@@ -1,0 +1,9 @@
+project: savantenvs/licensecc
+target: fuzz_acquire_license_plain
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_acquire_license_plain/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_acquire_license_plain
+    libfuzzer: true
+    timeout: 5

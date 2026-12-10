@@ -1,0 +1,9 @@
+[DEFAULT]
+lic_ver = 210
+end-version = 9.0
+extra-data = hacked-extra
+start-version = 1.0
+valid-from = 2020-01-01
+valid-to = 2099-12-31
+virtualization-type = CONTAINER
+sig = qpEfImmq+n42+TMnFrzNuF7+5AZEx6/j9lgZDhtbqGWutykXsdmabtZEZ4mrUkEWq6iSud7lNRNN89+Uqx7asYbwRCixczLFA+fZLziSXGJ/xd2p4BW7j48QEz+Fl4J4S6gMwmHGo1L2vz6l7MoeUPffMPJZcvQJSpE5+jNUqoB7LL78MqRrEnOma4uQNOsDU0RIqiCAn0Wkky6IE+OcGC+Ip1esN6ksv2hUazXCG3BbULmO7f6g4yTHA0C/VCm1WCQcw8tEs/EuN5oys2tB8EbdwoHT0prk/ZvI7VoBEFVme0GUDqhFnwWWIBzNfRLwXCwbqiHN5mO+MS05H9sW0w==
